@@ -1,0 +1,11 @@
+NFS MONITOR - Termos de Uso
+===========================
+
+Este software é fornecido "como está", sem garantias de qualquer tipo.
+
+O NFS MONITOR monitora pastas de NFS-e, extrai CNPJ de arquivos PDF e XML,
+e copia automaticamente para pastas de rede conforme configuração da API de clientes.
+
+Portal Nacional. Todos os direitos reservados.
+
+Ao clicar em "Aceito" e "Próximo", você concorda com os termos acima.

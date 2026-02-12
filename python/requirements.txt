@@ -1,0 +1,2 @@
+# Extração de texto de PDF (melhor que PyPDF2 para NFS-e)
+pdfplumber>=0.10.0

@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="NfsProcessor.App/NfsProcessor.App.csproj" />
+  <Project Path="NfsProcessor.Core/NfsProcessor.Core.csproj" />
+  <Project Path="NfsProcessor.Validator/NfsProcessor.Validator.csproj" />
+</Solution>
